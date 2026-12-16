@@ -1,0 +1,6 @@
+{
+  "name": "Gotoorkar Dental Clinic",
+  "description": "Comprehensive dental care in Chhatrapati Sambhajinagar, Maharashtra — gentle treatments, modern technology, and personalized patient care.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
